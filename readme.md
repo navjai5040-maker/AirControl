@@ -68,7 +68,7 @@ A real-time virtual mouse powered by webcam hand tracking. Control cursor moveme
 ### Running the Project
 
 ```bash
-python hand_mouse.py
+python main.py
 ```
 
 A live mirrored window titled **`live video`** will open. Position your hand comfortably in view of the webcam to begin controlling the cursor. Press **`q`** at any time to exit cleanly.
